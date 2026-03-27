@@ -1,0 +1,58 @@
+{
+  "dataRoles": [
+    {
+      "name": "category",
+      "kind": "Grouping",
+      "displayName": "Status",
+      "description": "SLA Status field (SLA Met / SLA Violations)"
+    },
+    {
+      "name": "measure",
+      "kind": "Measure",
+      "displayName": "Count",
+      "description": "LM Response SLA Count"
+    }
+  ],
+  "dataViewMappings": [
+    {
+      "categorical": {
+        "categories": {
+          "for": { "in": "category" },
+          "dataReductionAlgorithm": { "top": { "count": 10 } }
+        },
+        "values": {
+          "select": [
+            { "bind": { "to": "measure" } }
+          ]
+        }
+      }
+    }
+  ],
+  "objects": {
+    "colorSettings": {
+      "properties": {
+        "slaMet": {
+          "type": { "fill": { "solid": { "color": true } } },
+          "displayName": "SLA Met Color"
+        },
+        "slaViol": {
+          "type": { "fill": { "solid": { "color": true } } },
+          "displayName": "SLA Violations Color"
+        }
+      }
+    },
+    "animSettings": {
+      "properties": {
+        "enablePulse": {
+          "type": { "bool": true },
+          "displayName": "Enable pulse animation"
+        },
+        "enableGlow": {
+          "type": { "bool": true },
+          "displayName": "Enable glow effect"
+        }
+      }
+    }
+  },
+  "privileges": []
+}

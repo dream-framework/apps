@@ -1,0 +1,20 @@
+{
+  "name": "sla-pie-visual",
+  "version": "1.0.0",
+  "scripts": {
+    "pbiviz": "pbiviz",
+    "start": "pbiviz start",
+    "build": "pbiviz package",
+    "lint": "tslint -r node_modules/tslint-microsoft-contrib/ 'src/**/*.ts'"
+  },
+  "dependencies": {
+    "echarts": "^5.4.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.22.0",
+    "powerbi-visuals-api": "~5.3.0",
+    "powerbi-visuals-tools": "^5.2.2",
+    "ts-loader": "^9.4.3",
+    "typescript": "^5.0.4"
+  }
+}

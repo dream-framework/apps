@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "lib": ["ES6", "DOM"],
+    "module": "commonjs",
+    "strict": false,
+    "noImplicitAny": false,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "outDir": "./.tmp/build/",
+    "sourceMap": true,
+    "experimentalDecorators": true,
+    "declaration": true,
+    "moduleResolution": "Node"
+  },
+  "files": [
+    "./src/visual.ts"
+  ]
+}
